@@ -1,0 +1,22 @@
+# Build artifacts and binaries
+Image
+Image.gz
+Image.*-dtb
+*.zip
+*.apk
+*.ko
+*.o
+*.cmd
+.*.cmd
+*.symversions
+*.dts
+*.dtsi
+*.log
+*.tmp
+
+# Local files
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+.vscode/
