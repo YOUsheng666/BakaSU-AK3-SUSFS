@@ -1,4 +1,4 @@
-# BakaSU 35337 + SUSFS v2.4.0 for iQOO Neo8 (PD2301)
+# BakaSU 35341 (v1.0.0) + SUSFS v2.4.0 for iQOO Neo8 (PD2301)
 
 适用于 vivo iQOO Neo8（型号 V2301A，代号 PD2301，SM8475）OriginOS 6 / Android 16，系统版本 `PD2301_A_16.3.17.0.W10.V000L1`。
 
@@ -7,7 +7,7 @@
 | 项目 | 版本 |
 | --- | --- |
 | 内核 | Linux 5.10.246-gki-g8c3d0d7851ff |
-| 管理器 | BakaSU 35337（v4.2.0-rc3-07ca95c7，UAPI 7） |
+| 管理器 | BakaSU 35341（v1.0.0-5a0e8dd6，UAPI 7） |
 | SUSFS | v2.4.0，内置内核 |
 | 管理器包名 | com.resukisu.resukisu |
 
@@ -22,7 +22,7 @@
 ## 说明
 
 - 内核基于 vivo 官方 SM8475 Android 16 源码（16.3.17.0）。
-- 管理器内核代码来自 BakaSU 提交 `07ca95c7`，放在 `manager-kernel/`，构建时作为主线的 `drivers/kernelsu` 使用。
+- 管理器内核代码来自 BakaSU 提交 `5a0e8dd6`（v1.0.0），放在 `manager-kernel/`，构建时作为主线的 `drivers/kernelsu` 使用。
 - `patches/0001-fix-susfs-header-include.patch` 修复了同时启用 `CONFIG_KSU_SUSFS_SUS_PATH` 且未启用 `CONFIG_KSU_SUSFS_PRIORITY_UID_FILTER` 时的头文件包含问题，`manager-kernel/` 中已包含修复后的文件。
 - SUSFS 源码位于 `susfs/kernel_patches/`，对应 `simonpunk/susfs4ksu` 的 `gki-android12-5.10` 分支。
 - `config/pd2301_16.3.17.0.config` 是实际编译使用的完整内核配置。
